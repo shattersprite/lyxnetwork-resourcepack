@@ -1,5 +1,9 @@
 # Lyx Network resource packs
 
+## Harbor 2.2
+
+[Java 26.3 • Warps, ranks and auctions](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-2.2.zip) adds the warp directory and rank selector. SHA-1 `dc1705147a9d167f99b0e3298367e38bf1c6300c`. Use the Bedrock download below for the existing icon set.
+
 ## Harbor 2.1.1
 
 - [Java 26.3 • Auction house and rank badges](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-Auctions.zip) includes custom auction screens, the main and rank menus, and 90 Boxpix icons, 61 Essential icons and 12 rank labels. SHA-1 `2482eb5435ecb01a06757aec73f687a091c3adaf`.
