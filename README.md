@@ -1,12 +1,12 @@
 # Lyx Network resource packs
 
-## Harbor 2.1
+## Harbor 2.1.1
 
-- [Java 26.3 • Auction house and rank badges](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-Auctions.zip) includes custom auction screens, the main and rank menus, and 90 Boxpix icons. SHA-1 `f47272ca5751878606b0bae5349ed782402f4683`.
-- [Bedrock • Menu icons and 90 badges](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-Bedrock-2.1.mcpack) includes title and badge glyphs for supported clients. The inventory uses the Bedrock layout.
+- [Java 26.3 • Auction house and rank badges](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-Auctions.zip) includes custom auction screens, the main and rank menus, and 90 Boxpix icons, 61 Essential icons and 12 rank labels. SHA-1 `e1201544d5cd1fe1b179f08313f2c379a741dc21`.
+- [Bedrock • Menu icons and 151 icons and rank labels](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-Bedrock-2.1.mcpack) includes title and badge glyphs for supported clients. The inventory uses the Bedrock layout.
 - Open the auction house with `/ah` and browse badges with `/hb icons`.
 
-Verified Mod Icons by Boxpix Studios. Included for Lyx Network gameplay. No rights to redistribute these assets are granted.
+Verified Mod Icons by Boxpix Studios. Essential Icons by Crystal Creations. Labels from Rank Free with custom Manager, Developer and VIP variants. Included for Lyx Network gameplay. No rights to redistribute these assets are granted.
 
 ## Harbor 2.0
 
