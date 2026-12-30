@@ -1,5 +1,9 @@
 # Lyx Network resource packs
 
+## Harbor 2.3
+
+[Java 26.3 • LyxNetwork SMP](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-2.3.zip) includes the new title graphic and all Harbor 2.2 menus. SHA-1 `62666bbafdea53d8db53a0b04338d8bdda7bd569`. Use `/hb tab compact` for a smaller header, `/hb tab full` for the full layout, or `/hb title` to preview the welcome graphic.
+
 ## Harbor 2.2
 
 [Java 26.3 • Warps, ranks and auctions](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-2.2.zip) adds the warp directory and rank selector. SHA-1 `21d108f6d81ef8adcb9bbbe50a507c42d3c10925`. Use the Bedrock download below for the existing icon set.
