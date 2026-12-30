@@ -2,7 +2,7 @@
 
 ## Harbor 2.2
 
-[Java 26.3 • Warps, ranks and auctions](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-2.2.zip) adds the warp directory and rank selector. SHA-1 `dc1705147a9d167f99b0e3298367e38bf1c6300c`. Use the Bedrock download below for the existing icon set.
+[Java 26.3 • Warps, ranks and auctions](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-2.2.zip) adds the warp directory and rank selector. SHA-1 `21d108f6d81ef8adcb9bbbe50a507c42d3c10925`. Use the Bedrock download below for the existing icon set.
 
 ## Harbor 2.1.1
 
