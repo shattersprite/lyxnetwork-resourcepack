@@ -2,7 +2,7 @@
 
 ## Harbor 2.1.1
 
-- [Java 26.3 • Auction house and rank badges](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-Auctions.zip) includes custom auction screens, the main and rank menus, and 90 Boxpix icons, 61 Essential icons and 12 rank labels. SHA-1 `e1201544d5cd1fe1b179f08313f2c379a741dc21`.
+- [Java 26.3 • Auction house and rank badges](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-Auctions.zip) includes custom auction screens, the main and rank menus, and 90 Boxpix icons, 61 Essential icons and 12 rank labels. SHA-1 `2482eb5435ecb01a06757aec73f687a091c3adaf`.
 - [Bedrock • Menu icons and 151 icons and rank labels](https://raw.githubusercontent.com/shattersprite/lyxnetwork-resourcepack/main/Lyx-Bedrock-2.1.mcpack) includes title and badge glyphs for supported clients. The inventory uses the Bedrock layout.
 - Open the auction house with `/ah` and browse badges with `/hb icons`.
 
